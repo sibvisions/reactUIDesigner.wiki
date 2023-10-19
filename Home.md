@@ -1,0 +1,1 @@
+The reactui-designer lets you easily easily design your own color-schemes and themes for the [ReactUI](https://github.com/sibvisions/reactUI). Via color-picker or text inputs you can edit the css-variables, which are used for in the ReactUI. The changes are updated live.
